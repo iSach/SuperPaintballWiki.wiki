@@ -72,9 +72,6 @@ MySQL:
   port: '3306'
   database: SuperPaintball
   username: root
- 
-
-TRANSLATIONS:
 
 
 </code></pre>
