@@ -1,0 +1,80 @@
+<pre><code>
+# ############################################################
+# # +------------------------------------------------------+ #
+# # |                     Main Config                      | #
+# # +------------------------------------------------------+ #
+# ############################################################
+# World -> the world where are everything, kits, the arena, the spec spawn, the lobby spawn etc...
+#
+# Min-Players -> Min amount of players to start the game.
+#
+# Max-Players -> Max amount of players.
+#
+# Money-System -> mysql or file or vault -> System it will use to store/add/remove money of players.
+#
+# Stats-System -> mysql or file -> System it will use to store the stats (kills, wins, etc) of players
+#
+# Start-Cooldown -> Time (in seconds) before starting the game when there are enough players.
+#
+# Stats-On-Game-End -> Set if you want that 3 seconds after the end game, stats appear in the chat to each player.
+#
+# Rewards -> Set if you want a reward for kills, wins and participation, and how much per.
+#
+# Kits -> Set if a kit to be paid, and if yes for how much.
+#
+# MySQL -> MySQL infos if you put mysql to stats or money system.
+
+World: world
+Min-Players: 2
+Max-Players: 8
+Money-System: file
+Stats-System: file
+Lobby:
+  Start-Cooldown: 10
+Stats-On-Game-End: true
+Money-On-Scoreboard: false
+Rewards:
+  Kills:
+    reward: true
+    money-per-kill: 5
+  Win:
+    reward: true
+    money-per-win: 10
+  Participation:
+    reward: true
+    money-per-participation: 10
+Go-Back-To-Hub:
+  Item: false
+  Item-Type: BARRIER
+  Item-Name: §c§lGo Back To Hub
+  Hub-Name: Hub
+Kits:
+  Shotgun:
+    paid: false
+    price: 2000
+  MachineGun:
+    paid: true
+    price: 4000
+Achievements:
+  Paintball-Starter:
+    Reward: 100
+  Paintball-King:
+    Reward: 500
+  Paintball-Master:
+    Reward: 1000
+  Paintball-Serial-Killer:
+    Reward: 500
+  Paintball-Last-Stand:
+    Reward: 100
+MySQL:
+  password: password
+  hostname: localhost
+  port: '3306'
+  database: SuperPaintball
+  username: root
+ 
+
+TRANSLATIONS:
+
+
+</code></pre>
